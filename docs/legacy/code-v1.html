@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+
+<html class="" lang="id">
+
+<head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Hanif | Creative Dev &amp; Multimedia</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Inter:wght@400..700&amp;family=Space+Grotesk:wght@400..700&amp;display=swap"
+                rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet" />
+        <script id="tailwind-config">
+                tailwind.config = {
+                        darkMode: "class",
+                        theme: {
+                                extend: {
+                                        "colors": {
+                                                "inverse-surface": "#e5e2e1",
+                                                "on-tertiary": "#303221",
+                                                "on-background": "#e5e2e1",
+                                                "surface-container-lowest": "#0e0e0e",
+                                                "on-surface": "#e5e2e1",
+                                                "tertiary-fixed": "#e4e4cc",
+                                                "secondary-container": "#00a8a0",
+                                                "error-container": "#93000a",
+                                                "on-surface-variant": "#d0c6ab",
+                                                "outline-variant": "#4d4732",
+                                                "surface-container-low": "#1c1b1b",
+                                                "surface-container": "#201f1f",
+                                                "surface-variant": "#353534",
+                                                "outline": "#999077",
+                                                "on-tertiary-fixed-variant": "#474836",
+                                                "on-secondary-fixed-variant": "#00504c",
+                                                "surface-bright": "#393939",
+                                                "on-primary-fixed": "#221b00",
+                                                "on-primary": "#3a3000",
+                                                "secondary-fixed-dim": "#59dad1",
+                                                "tertiary": "#f8f8de",
+                                                "tertiary-fixed-dim": "#c8c8b0",
+                                                "on-tertiary-fixed": "#1b1d0e",
+                                                "background": "#131313",
+                                                "on-secondary-fixed": "#00201e",
+                                                "surface-tint": "#e9c400",
+                                                "on-primary-fixed-variant": "#544600",
+                                                "primary-fixed": "#ffe16d",
+                                                "secondary-fixed": "#79f6ed",
+                                                "inverse-primary": "#705d00",
+                                                "on-error-container": "#ffdad6",
+                                                "surface-container-highest": "#353534",
+                                                "primary-container": "#ffd700",
+                                                "primary": "#fff6df",
+                                                "on-tertiary-container": "#5f604d",
+                                                "surface": "#131313",
+                                                "on-secondary-container": "#003532",
+                                                "primary-fixed-dim": "#e9c400",
+                                                "tertiary-container": "#dbdbc3",
+                                                "surface-container-high": "#2a2a2a",
+                                                "on-secondary": "#003734",
+                                                "surface-dim": "#131313",
+                                                "secondary": "#59dad1",
+                                                "on-error": "#690005",
+                                                "error": "#ffb4ab",
+                                                "inverse-on-surface": "#313030",
+                                                "on-primary-container": "#705e00"
+                                        },
+                                        "borderRadius": {
+                                                "DEFAULT": "0.25rem",
+                                                "lg": "0.5rem",
+                                                "xl": "0.75rem",
+                                                "full": "9999px"
+                                        },
+                                        "spacing": {
+                                                "margin-mobile": "16px",
+                                                "margin-desktop": "64px",
+                                                "base": "8px",
+                                                "gutter": "24px",
+                                                "collage-overlap": "-32px"
+                                        },
+                                        "fontFamily": {
+                                                "headline-lg-mobile": [
+                                                        "Bricolage Grotesque"
+                                                ],
+                                                "body-md": [
+                                                        "Inter"
+                                                ],
+                                                "headline-lg": [
+                                                        "Bricolage Grotesque"
+                                                ],
+                                                "label-sm": [
+                                                        "Space Grotesk"
+                                                ],
+                                                "display-xl": [
+                                                        "Bricolage Grotesque"
+                                                ]
+                                        },
+                                        "fontSize": {
+                                                "headline-lg-mobile": [
+                                                        "36px",
+                                                        {
+                                                                "lineHeight": "1.1",
+                                                                "fontWeight": "800"
+                                                        }
+                                                ],
+                                                "body-md": [
+                                                        "16px",
+                                                        {
+                                                                "lineHeight": "1.6",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "headline-lg": [
+                                                        "48px",
+                                                        {
+                                                                "lineHeight": "1.1",
+                                                                "fontWeight": "800"
+                                                        }
+                                                ],
+                                                "label-sm": [
+                                                        "14px",
+                                                        {
+                                                                "lineHeight": "1.2",
+                                                                "fontWeight": "600"
+                                                        }
+                                                ],
+                                                "display-xl": [
+                                                        "80px",
+                                                        {
+                                                                "lineHeight": "1.0",
+                                                                "letterSpacing": "-0.04em",
+                                                                "fontWeight": "800"
+                                                        }
+                                                ]
+                                        }
+                                },
+                        },
+                }
+        </script>
+        <style>
+                body {
+                        background-color: #f8f8de;
+                        background-image: radial-gradient(#d0c6ab 1px, transparent 1px);
+                        background-size: 20px 20px;
+                }
+
+                .paper-edge {
+                        mask-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 10" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L100 0 L100 10 L0 10 Z" fill="white"/><path d="M0 10 Q 5 5, 10 10 T 20 10 T 30 10 T 40 10 T 50 10 T 60 10 T 70 10 T 80 10 T 90 10 T 100 10 L100 0 L0 0 Z" fill="black"/></svg>');
+                        mask-size: 100% 100%;
+                }
+
+                .scribble-underline {
+                        position: relative;
+                        display: inline-block;
+                }
+
+                .scribble-underline::after {
+                        content: '';
+                        position: absolute;
+                        bottom: -4px;
+                        left: 0;
+                        width: 100%;
+                        height: 6px;
+                        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,5 Q20,0 40,5 T80,5 T100,5" stroke="%2300a8a0" stroke-width="2" fill="none"/></svg>');
+                        background-size: 100% 100%;
+                }
+        </style>
+</head>
+
+<body
+        class="text-on-secondary-fixed font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+        <!-- TopAppBar -->
+        <header
+                class="bg-tertiary/90 backdrop-blur-sm full-width top-0 sticky z-50 border-b-2 border-outline-variant shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+                <div
+                        class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 mx-auto max-w-7xl">
+                        <a class="font-display-xl text-display-xl tracking-tighter text-on-secondary-fixed hover:text-on-secondary-fixed-variant hover:skew-x-2 transition-transform"
+                                href="#">HANIF.EXE</a>
+                        <nav class="hidden md:flex gap-6 items-center">
+                                <a class="text-on-secondary-fixed font-bold underline decoration-wavy decoration-secondary-container hover:text-on-secondary-fixed-variant hover:skew-x-2 transition-transform font-label-sm text-label-sm"
+                                        href="#home">Home</a>
+                                <a class="text-on-tertiary-container hover:text-on-secondary-fixed-variant hover:skew-x-2 transition-transform font-label-sm text-label-sm"
+                                        href="#works">Works</a>
+                                <a class="text-on-tertiary-container hover:text-on-secondary-fixed-variant hover:skew-x-2 transition-transform font-label-sm text-label-sm"
+                                        href="#about">About</a>
+                                <a class="text-on-tertiary-container hover:text-on-secondary-fixed-variant hover:skew-x-2 transition-transform font-label-sm text-label-sm"
+                                        href="#contact">Contact</a>
+                        </nav>
+                        <a class="hidden md:inline-flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm border-2 border-black px-6 py-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-y-1 hover:translate-x-1 transition-all duration-100"
+                                href="#contact">
+                                Let's Talk
+                        </a>
+                        <button class="md:hidden text-on-secondary-fixed">
+                                <span class="material-symbols-outlined text-3xl">menu</span>
+                        </button>
+                </div>
+        </header>
+        <main class="max-w-7xl mx-auto w-full pt-12 md:pt-24 pb-20">
+                <!-- Hero Section -->
+                <section class="px-margin-mobile md:px-margin-desktop min-h-[80vh] flex flex-col md:flex-row items-center justify-center gap-12 relative mb-32"
+                        id="home">
+                        <!-- Decorative Elements -->
+                        <div
+                                class="absolute top-10 left-10 w-24 h-24 bg-secondary-container rounded-full mix-blend-multiply opacity-50 blur-2xl">
+                        </div>
+                        <div
+                                class="absolute bottom-20 right-20 w-32 h-32 bg-primary-container rounded-full mix-blend-multiply opacity-40 blur-3xl">
+                        </div>
+                        <div class="md:w-1/2 flex flex-col items-start z-10">
+                                <div
+                                        class="inline-block bg-secondary-container text-white px-4 py-1 border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] -rotate-2 mb-6 font-label-sm text-label-sm">
+                                        HELLO WORLD
+                                </div>
+                                <h1
+                                        class="font-display-xl text-display-xl text-on-secondary-fixed mb-4 leading-none uppercase relative z-10">
+                                        <span
+                                                class="inline-block -rotate-2 bg-white px-4 py-1 border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] mb-2 text-on-secondary-fixed">HALO,</span><br /><span
+                                                class="inline-block rotate-1 mt-2 bg-primary-container text-on-primary-container px-4 py-1 border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">SAYA</span>
+                                        <span
+                                                class="inline-block -rotate-1 bg-primary-container text-on-primary-container px-4 py-1 border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">HANIF.</span>
+                                </h1>
+                                <p
+                                        class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-tertiary-container mb-8 mt-4">
+                                        Creative Front-End Developer &amp; Multimedia Enthusiast
+                                </p>
+                                <div class="flex flex-wrap gap-4 mt-4">
+                                        <a class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-8 py-4 border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-y-1 hover:translate-x-1 transition-all duration-100 uppercase tracking-wide"
+                                                href="#works">
+                                                Lihat Karya Saya
+                                        </a>
+                                        <a class="bg-secondary-container text-white font-label-sm text-label-sm px-8 py-4 border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-y-1 hover:translate-x-1 transition-all duration-100 uppercase tracking-wide flex items-center gap-2"
+                                                href="#">
+                                                <span class="material-symbols-outlined">download</span> Unduh CV
+                                        </a>
+                                </div>
+                        </div>
+                        <div class="md:w-1/2 relative z-10 mt-12 md:mt-0 flex justify-center">
+                                <!-- Collage Portrait Container -->
+                                <div class="relative w-full max-w-md aspect-square">
+                                        <!-- Background blobs/shapes -->
+                                        <div
+                                                class="absolute -top-4 -right-4 w-3/4 h-3/4 bg-primary-container border-2 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] rotate-3">
+                                        </div>
+                                        <div
+                                                class="absolute -bottom-4 -left-4 w-2/3 h-2/3 bg-secondary-container border-2 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] -rotate-6">
+                                        </div>
+                                        <!-- Main Image Placeholder (Torn Edge styling via wrapper) -->
+                                        <div
+                                                class="absolute inset-0 bg-white border-2 border-black overflow-hidden shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] z-10">
+                                                <img alt="Creative portrait of Hanif with halftone effects and urban background."
+                                                        class="w-full h-full object-cover mix-blend-luminosity opacity-90 hover:mix-blend-normal transition-all duration-500"
+                                                        data-alt="A gritty, urban-style portrait of an Asian male developer in dark streetwear. The photo has a high-contrast, slightly desaturated look with a noticeable halftone print texture overlay, giving it a zine or comic book feel. Background features subtle geometric shapes and vibrant yellow and teal tape accents in a collage style."
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwXxrIecgxVncjcW9B9mct4V-UqQ-fjArUiZ5euNCd-8ZtBMjZUVEViIo0H3j0vSOdAuRnLHixhE6DNMw6_qZLpmdAO5W9Y8TfFH-BXMB5vgbljFuTQ6J5GZnOcfIrhkI9seWpdM_7Za9b2_2fdl23pndACfuLJ51SJ277QD3dUvOrEI3htLYNTK8OvumNemBVcGAUMbuZuQPdQ4NUZsSMUKhOsYw4UlMckPu7jYRUGhMtkVmD9K71h85qRfdR9X9wWJmh10YlWo0" />
+                                        </div>
+                                        <!-- Collage Accents -->
+                                        <div
+                                                class="absolute -top-6 left-10 bg-white p-2 border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] rotate-12 z-20">
+                                                <span class="material-symbols-outlined text-4xl text-black">code</span>
+                                        </div>
+                                        <div
+                                                class="absolute top-1/2 -right-8 bg-white p-2 border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] -rotate-12 z-20">
+                                                <span
+                                                        class="material-symbols-outlined text-4xl text-black">design_services</span>
+                                        </div>
+                                        <!-- Tape -->
+                                        <div
+                                                class="absolute -top-2 left-1/2 w-24 h-6 bg-secondary-container/80 backdrop-blur-sm -rotate-3 z-30">
+                                        </div>
+                                        <div
+                                                class="absolute bottom-10 -right-4 w-16 h-6 bg-primary-container/80 backdrop-blur-sm rotate-45 z-30">
+                                        </div>
+                                        <div
+                                                class="absolute top-1/4 -left-2 w-4 h-1 bg-outline rotate-12 z-30 opacity-80">
+                                        </div>
+                                        <div
+                                                class="absolute bottom-1/4 -right-2 w-4 h-1 bg-outline -rotate-12 z-30 opacity-80">
+                                        </div>
+                                </div>
+                        </div>
+                </section>
+                <!-- About Me Section -->
+                <section class="px-margin-mobile md:px-margin-desktop mb-32 relative" id="about">
+                        <div
+                                class="absolute inset-0 bg-white border-2 border-outline-variant rotate-1 -translate-x-2 translate-y-2 -z-10">
+                        </div>
+                        <div
+                                class="bg-tertiary border-2 border-outline-variant p-8 md:p-12 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] relative z-10 max-w-4xl mx-auto paper-edge">
+                                <!-- Washi tape corner -->
+                                <div
+                                        class="absolute -top-3 -left-3 w-16 h-6 bg-primary-container -rotate-12 z-20 opacity-80">
+                                </div>
+                                <h2
+                                        class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-secondary-fixed mb-6 uppercase border-b-4 border-dashed border-outline-variant pb-4 w-fit">
+                                        About Me
+                                </h2>
+                                <div class="font-body-md text-body-md text-on-tertiary-container space-y-4">
+                                        <p class="text-xl text-on-secondary-fixed-variant font-bold">
+                                                I build digital experiences that feel tangible.
+                                        </p>
+                                        <p class="">
+                                                With a foundation in both rigid logic (code) and expressive chaos
+                                                (design), I specialize in crafting front-end interfaces that break the
+                                                generic mold. My approach treats web development like digital
+                                                scrapbooking—layering modern frameworks with raw, brutalist aesthetics.
+                                        </p>
+                                        <p class="">
+                                                Whether I'm writing React components or designing multimedia assets in
+                                                Adobe Suite, the goal is always to create something memorable,
+                                                accessible, and uncompromisingly bold.
+                                        </p>
+                                </div>
+                                <div class="absolute -top-2 right-10 w-8 h-2 bg-outline/50 rounded-full rotate-12 z-30">
+                                </div>
+                                <div
+                                        class="absolute -bottom-2 -right-4 w-20 h-6 bg-secondary-container/40 backdrop-blur-sm -rotate-6 z-20">
+                                </div>
+                        </div>
+                </section>
+                <!-- Showcase Proyek -->
+                <section class="px-margin-mobile md:px-margin-desktop mb-32" id="works">
+                        <div class="flex items-center justify-between mb-12">
+                                <h2
+                                        class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-secondary-fixed uppercase">
+                                        <div class="absolute -top-4 left-0 flex gap-1 opacity-50">
+                                                <div class="w-1 h-3 bg-outline"></div>
+                                                <div class="w-1 h-3 bg-outline"></div>
+                                        </div>
+                                        <span class="scribble-underline text-secondary-container">Showcase</span> Proyek
+                                </h2>
+                                <div class="h-1 flex-grow mx-8 border-t-2 border-dashed border-outline hidden md:block">
+                                </div>
+                                <span
+                                        class="material-symbols-outlined text-4xl text-primary-container animate-pulse hidden md:block">star</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12 relative z-10">
+                                <!-- Project Card 1: Device Mockup Style -->
+                                <div
+                                        class="bg-white p-6 border-2 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-2 hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-all duration-300 group hover:shadow-[16px_16px_0px_0px_rgba(0,0,0,1)]">
+                                        <div
+                                                class="absolute -top-4 left-1/2 -translate-x-1/2 w-20 h-6 bg-secondary-container/40 backdrop-blur-sm -rotate-2 z-20">
+                                        </div>
+                                        <div
+                                                class="relative w-full aspect-video bg-surface-container-lowest mb-6 border-2 border-black overflow-hidden flex items-center justify-center">
+                                                <img alt="Sleek device mockup showing a web application."
+                                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJoJdhvcRZrq-yXO80noxYKci-7bI0-mJjVYr_0VRM44invGUbJv8a5mf8UFwL07gtj9T2pVcs8KM5RsNplUyCBKnzyeU84T_lDRIpdyXTWcWCC_qNX75M6hVZ1x3ZgJnDKCxWKb8FTkAeZiQxB9T_cX3nD1RctgQ9sgCyIVWx-HwThFYkJLPS9ndxSMDNY5phbfXlN39a4kBnTYIUv48PeMDjNlsDos6tFCMMpNjK_f4RUadbjM1CHeGnx3vW8UVRqnf3l2jkVdw" />
+                                                <div
+                                                        class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                                        <span
+                                                                class="bg-primary-container text-black font-label-sm px-4 py-2 border-2 border-black">View
+                                                                Live</span>
+                                                </div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2 mb-4">
+                                                <span
+                                                        class="text-xs font-label-sm bg-white text-on-secondary-fixed px-2 py-1 border border-outline">React</span>
+                                                <span
+                                                        class="text-xs font-label-sm bg-white text-on-secondary-fixed px-2 py-1 border border-outline">Tailwind</span>
+                                        </div>
+                                        <h3
+                                                class="font-label-sm text-label-sm text-on-secondary-fixed text-xl uppercase mb-2">
+                                                Urban E-Commerce</h3>
+                                        <p class="font-body-md text-sm text-on-tertiary-container">A high-performance
+                                                storefront with brutalist UI elements.</p>
+                                </div>
+                                <!-- Project Card 2: Multimedia Collage -->
+                                <div
+                                        class="bg-tertiary p-6 border-2 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-2 hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-all duration-300 group mt-0 md:mt-12 hover:shadow-[16px_16px_0px_0px_rgba(0,0,0,1)]">
+                                        <div
+                                                class="absolute -top-3 -left-2 w-16 h-5 bg-primary-container/60 backdrop-blur-sm rotate-12 z-20">
+                                        </div>
+                                        <div
+                                                class="relative w-full aspect-square bg-white mb-6 border-2 border-black overflow-hidden flex items-center justify-center -rotate-2 group-hover:rotate-0 transition-transform">
+                                                <img alt="Multimedia collage artwork."
+                                                        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzo2mlGZRiYaEIGV5ZjeNDQWVvPR1JQusDNn2KoI5Xm-fuEc2ShWARNb02cyPbxSq6p4uqA6dnfBhj_OdzWjfgAKQXMdCcWdkVkZVAbXgeD3yv11jfRrArkikaD8UcC604SRdWIZ5xWwtnV0CONNx0Rk08Lel8daGGqdfJ1P_ABQZ4zhV3e8q7Ti1ENi8G30zMJP7jNF_c5zRRbSZfBjvvJ-gExHOU-cjjENJvEcMhb5eJ1AP737EU0rp9CUOGCfjb0M4EfoA6NJw" />
+                                                <div
+                                                        class="absolute inset-0 bg-secondary-container/10 mix-blend-overlay">
+                                                </div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2 mb-4">
+                                                <span
+                                                        class="text-xs font-label-sm bg-white text-secondary-container px-2 py-1 border border-secondary-container">Adobe
+                                                        Ps</span>
+                                                <span
+                                                        class="text-xs font-label-sm bg-white text-secondary-container px-2 py-1 border border-secondary-container">Figma</span>
+                                        </div>
+                                        <h3
+                                                class="font-label-sm text-label-sm text-on-secondary-fixed text-xl uppercase mb-2">
+                                                Zine Layout Concept</h3>
+                                        <p class="font-body-md text-sm text-on-tertiary-container">Experimental
+                                                editorial design mixing digital assets and scanned textures.</p>
+                                </div>
+                                <!-- Project Card 3: Graphic / Branding -->
+                                <div
+                                        class="bg-primary-container p-6 border-2 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-2 hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-all duration-300 group hover:shadow-[16px_16px_0px_0px_rgba(0,0,0,1)]">
+                                        <div
+                                                class="absolute -top-2 -right-2 w-12 h-6 bg-white/50 backdrop-blur-sm rotate-45 z-20">
+                                        </div>
+                                        <div
+                                                class="relative w-full aspect-video bg-white mb-6 border-2 border-black overflow-hidden flex items-center justify-center p-4">
+                                                <div
+                                                        class="w-full h-full border-4 border-dashed border-black flex items-center justify-center bg-yellow-50">
+                                                        <img alt="Branding mockups with vibrant colors."
+                                                                class="w-full h-full object-cover"
+                                                                data-alt="A flat lay composition of abstract branding materials. The scene includes scattered paper textures, a bold typography poster with chaotic layout, and a prominent yellow squiggly line graphic. The lighting is harsh, creating sharp, dark drop shadows characteristic of brutalist graphic design."
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeo8CiyQsVvgWJK3SYIqRSX-BJRHXg2cNHRF6I_vRrX8RdAZLijh8keWrPXI24jB34_DQzsMCbP7d9l_PP7CWtDKSWNkSG3EV_LeyZkTcxD0QpOTraLpk49rNa9N2xLWTEnuTsW0xj2FleeVYWf93aqDr-PWZshb1FjpP9Aat9mnxFxhL-arDt4badZx-hDy9e8sE3I0hKb_Bo1zmspODEQy7u3TTL_GmM9xS8R5o2tNyr9x2YW6187uUHESiCHZnkENuH-dkTjwE" />
+                                                </div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2 mb-4">
+                                                <span
+                                                        class="text-xs font-label-sm bg-black text-white px-2 py-1">Branding</span>
+                                                <span
+                                                        class="text-xs font-label-sm bg-black text-white px-2 py-1">Identity</span>
+                                        </div>
+                                        <h3
+                                                class="font-label-sm text-label-sm text-black text-xl uppercase mb-2 font-bold">
+                                                Noir Fest Identity</h3>
+                                        <p class="font-body-md text-sm text-on-primary-container font-medium">Visual
+                                                identity for an underground film festival.</p>
+                                </div>
+                        </div>
+                </section>
+                <!-- Keahlian & Teknologi -->
+                <div class="w-full h-8 bg-white paper-edge mb-12 border-y-2 border-outline-variant"></div>
+                <section class="px-margin-mobile md:px-margin-desktop mb-32">
+                        <h2
+                                class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-secondary-fixed text-center uppercase mb-12">
+                                Tech <span class="text-secondary-container">&amp;</span> Tools
+                        </h2>
+                        <div class="flex flex-wrap justify-center gap-6 max-w-4xl mx-auto">
+                                <!-- Tech Item -->
+                                <div
+                                        class="bg-white border-2 border-black p-4 w-32 h-32 flex flex-col items-center justify-center gap-2 rotate-2 hover:-rotate-2 transition-transform shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:border-secondary-container hover:text-secondary-container group">
+                                        <span
+                                                class="material-symbols-outlined text-4xl text-on-tertiary-container group-hover:text-secondary-container transition-colors">code</span>
+                                        <span
+                                                class="font-label-sm text-sm uppercase text-on-tertiary-container group-hover:text-secondary-container">React</span>
+                                </div>
+                                <div
+                                        class="bg-white border-2 border-black p-4 w-32 h-32 flex flex-col items-center justify-center gap-2 -rotate-3 hover:rotate-3 transition-transform shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:border-primary-container hover:text-primary-container group">
+                                        <span
+                                                class="material-symbols-outlined text-4xl text-on-tertiary-container group-hover:text-primary-container transition-colors">css</span>
+                                        <span
+                                                class="font-label-sm text-sm uppercase text-on-tertiary-container group-hover:text-primary-container">Tailwind</span>
+                                </div>
+                                <div
+                                        class="bg-white border-2 border-black p-4 w-32 h-32 flex flex-col items-center justify-center gap-2 rotate-1 hover:-rotate-1 transition-transform shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:border-error hover:text-error group">
+                                        <span
+                                                class="material-symbols-outlined text-4xl text-on-tertiary-container group-hover:text-error transition-colors">draw</span>
+                                        <span
+                                                class="font-label-sm text-sm uppercase text-on-tertiary-container group-hover:text-error">Figma</span>
+                                </div>
+                                <div
+                                        class="bg-white border-2 border-black p-4 w-32 h-32 flex flex-col items-center justify-center gap-2 -rotate-2 hover:rotate-2 transition-transform shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:border-secondary-container hover:text-secondary-container group">
+                                        <span
+                                                class="material-symbols-outlined text-4xl text-on-tertiary-container group-hover:text-secondary-container transition-colors">brush</span>
+                                        <span
+                                                class="font-label-sm text-sm uppercase text-on-tertiary-container group-hover:text-secondary-container">Adobe
+                                                CC</span>
+                                </div>
+                                <div
+                                        class="bg-white border-2 border-black p-4 w-32 h-32 flex flex-col items-center justify-center gap-2 rotate-3 hover:-rotate-3 transition-transform shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] group hover:bg-black hover:text-white">
+                                        <span
+                                                class="material-symbols-outlined text-4xl text-on-tertiary-container group-hover:text-white transition-colors">terminal</span>
+                                        <span
+                                                class="font-label-sm text-sm uppercase text-on-tertiary-container group-hover:text-white">Git</span>
+                                </div>
+                        </div>
+                </section>
+        </main>
+        <!-- Footer / Contact -->
+        <footer class="bg-tertiary full-width p-12 mt-20 border-t-4 border-dashed border-outline flex flex-col md:flex-row justify-between items-center gap-base w-full px-margin-mobile md:px-margin-desktop mx-auto"
+                id="contact">
+                <div class="flex flex-col items-center md:items-start gap-4">
+                        <h2
+                                class="font-headline-lg text-headline-lg text-on-secondary-fixed uppercase text-center md:text-left">
+                                Let's <span class="text-secondary-container">Connect</span>
+                        </h2>
+                        <p class="font-body-md text-body-md text-on-tertiary-container">
+                                Available for freelance opportunities.
+                        </p>
+                </div>
+                <div class="flex gap-6 mt-8 md:mt-0">
+                        <!-- Social Links mapped from JSON -->
+                        <a aria-label="Instagram"
+                                class="w-12 h-12 bg-white border-2 border-black flex items-center justify-center text-on-secondary-fixed hover:bg-primary-container hover:-rotate-2 hover:-translate-y-1 transition-all shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none"
+                                href="#">
+                                <span class="material-symbols-outlined">photo_camera</span>
+                        </a>
+                        <a aria-label="LinkedIn"
+                                class="w-12 h-12 bg-white border-2 border-black flex items-center justify-center text-on-secondary-fixed hover:bg-primary-container hover:-rotate-2 hover:-translate-y-1 transition-all shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none"
+                                href="#">
+                                <span class="material-symbols-outlined">work</span>
+                        </a>
+                        <a aria-label="GitHub"
+                                class="w-12 h-12 bg-white border-2 border-black flex items-center justify-center text-on-secondary-fixed hover:bg-primary-container hover:-rotate-2 hover:-translate-y-1 transition-all shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none"
+                                href="#">
+                                <span class="material-symbols-outlined">code_blocks</span>
+                        </a>
+                        <a aria-label="Dribbble"
+                                class="w-12 h-12 bg-white border-2 border-black flex items-center justify-center text-on-secondary-fixed hover:bg-primary-container hover:-rotate-2 hover:-translate-y-1 transition-all shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none"
+                                href="#">
+                                <span class="material-symbols-outlined">sports_basketball</span>
+                        </a>
+                </div>
+                <div
+                        class="font-body-md text-body-md text-on-tertiary-container mt-8 md:mt-0 text-center md:text-right text-sm">
+                        © 2026 HANIF. BUILT WITH COFFEE &amp; COLLAGE.
+                </div>
+        </footer>
+</body>
+
+</html>
